@@ -28,7 +28,7 @@ export default defineConfig({
       },
       workbox: {
         // OCR (Tesseract), idioma português e leitor de PDF ficam no pré-cache: tudo funciona offline após a instalação.
-        globPatterns: ['**/*.{js,mjs,css,html,svg,png,woff2,webmanifest,wasm,gz}'],
+        globPatterns: ['**/*.{js,mjs,css,html,svg,png,woff2,webmanifest,wasm,gz,json}'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,

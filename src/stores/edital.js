@@ -8,7 +8,8 @@ import { norm } from '../utils/text'
 import { isValidDateStr } from '../utils/date'
 import { withHistory, STAGE_STATUS } from '../services/stageEngine'
 import { useConcursoStore } from './concurso'
-import { useSubjectsStore } from './subjects'
+import { useSubjectsStore, SUBJECT_COLORS } from './subjects'
+import { buildExportJson } from '../services/jsonEdital'
 import { useSettingsStore } from './settings'
 
 /** Edital importado: documentos, etapas do cronograma, vínculos com o histórico e registro de alterações. */
@@ -170,6 +171,68 @@ export const useEditalStore = defineStore('edital', () => {
     return { applied: logs.length - 1 }
   }
 
+  // --- importação por JSON (arquivo estruturado, sem PDF) ---
+  /**
+   * Grava o concurso do JSON em UMA transação (tudo ou nada). Nunca altera concursos existentes:
+   * `mode` 'new' cria um concurso novo; 'version' cria uma nova versão ao lado do existente (nome "(versão N)").
+   * Matérias já existentes (mesmo nome) são reutilizadas; as demais são criadas dentro da mesma transação.
+   */
+  async function importJson(data, { mode = 'new', hash = '', fileName = 'edital.json', versionOf = null } = {}) {
+    const now = new Date().toISOString()
+    const base = data.contest
+    const siblings = concurso.contests.filter((c) => c.importKey === data.key || c.id === versionOf)
+    const version = mode === 'version' ? Math.max(1, ...siblings.map((c) => c.version || 1)) + 1 : 1
+    const contest = {
+      id: uid(), subjectIds: [], createdAt: now, ...base, name: mode === 'version' ? `${base.name} (versão ${version})` : base.name,
+      importKey: data.key, importHash: hash, importedAt: now, version, ...(versionOf ? { versionOf } : {}), examStructure: []
+    }
+    const newSubjects = [], subjIds = []
+    const known = [...subjects.items]
+    data.subjects.forEach((d) => {
+      let s = known.find((x) => norm(x.name) === norm(d.name))
+      if (!s) { s = { id: uid(), name: d.name, color: SUBJECT_COLORS[known.length % SUBJECT_COLORS.length], active: true, createdAt: now }; newSubjects.push(s); known.push(s) }
+      subjIds.push(s.id)
+      contest.examStructure.push({ subjectId: s.id, externalId: d.extId, questions: d.questions, weight: d.weight, points: d.points })
+    })
+    contest.subjectIds = [...new Set(subjIds)]
+    const docRec = { id: uid(), contestId: contest.id, name: fileName, kind: 'json', importedAt: now, pageCount: 0, ocrPages: 0, pages: [] }
+    const topics = []
+    data.subjects.forEach((d, di) => {
+      let parent = null, order = 0, sub = 0
+      for (const it of d.items) {
+        const top = it.depth === 0
+        if (top) { parent = null; order = topics.filter((t) => t.subjectId === subjIds[di] && !t.parentId).length; sub = 0 }
+        const t = {
+          id: uid(), contestId: contest.id, subjectId: subjIds[di], parentId: top ? null : parent, name: it.text, numbering: top ? String(order + 1) : `${order + 1}.${++sub}`,
+          status: it.status, order: top ? order : sub - 1, reviews: [], lastReviewedAt: '', createdAt: now, externalId: it.extId, completedAt: it.completedAt || '', notes: it.notes || '',
+          source: { docId: docRec.id, page: 0 }, matchState: 'pending'
+        }
+        if (top) parent = t.id
+        topics.push(t)
+      }
+    })
+    const stageRecs = data.stages.map((s) => ({
+      id: uid(), externalId: s.id, contestId: contest.id, key: s.key, name: s.name, startDate: s.startDate, endDate: s.endDate, time: s.time, description: s.description,
+      status: 'not_started', source: { docId: docRec.id, page: 0, excerpt: s.name }, notes: '', score: '', rank: '', result: '', statusUpdatedAt: '', history: [], dateHistory: [], createdAt: now, tbd: !s.startDate
+    }))
+    const log = { id: uid(), contestId: contest.id, docId: docRec.id, at: now, kind: 'import', label: `Edital importado do JSON: ${fileName}`, detail: `${topics.length} assunto(s), ${stageRecs.length} etapa(s)` }
+    await withTx(['subjects', 'contests', 'syllabus', 'contestStages', 'editalDocs', 'editalChanges'], 'readwrite', async (s) => {
+      for (const x of newSubjects) await s.subjects.put(x)
+      await s.contests.put(contest); await s.editalDocs.put(docRec); await s.editalChanges.put(log)
+      for (const t of topics) await s.syllabus.put(t)
+      for (const st of stageRecs) await s.contestStages.put(st)
+    }) // se algo falhar, a transação é abortada e nada é gravado
+    await subjects.load()
+    await settings.setCurrentContest(contest.id)
+    await Promise.all([concurso.load(), load()])
+    return { contest, topics: topics.length, stages: stageRecs.length, subjects: newSubjects.length }
+  }
+  /** Exporta o concurso atual (ou o informado) no formato JSON importável. */
+  function exportJson(contestId = concurso.current?.id) {
+    const contest = concurso.contests.find((c) => c.id === contestId); if (!contest) return null
+    return buildExportJson({ contest: plain(contest), topics: plain(concurso.syllabus.filter((t) => t.contestId === contestId && !t.withdrawn)), stages: plain(stages.value.filter((s) => s.contestId === contestId)), subjects: plain(subjects.items) })
+  }
+
   // --- vínculos com o histórico (somente o usuário confirma) ---
   /**
    * Confirma uma correspondência. `records`: [{ kind, ids:[...] }] — grava uma referência por registro original.
@@ -214,5 +277,5 @@ export const useEditalStore = defineStore('edital', () => {
     await Promise.all([concurso.load(), load()])
   }
 
-  return { docs, stages, links, changes, myStages, myDocs, myChanges, linksByTopic, contestId, synonymsText, load, docById, confirmImport, saveStage, updateStageStatus, removeStage, applyRectification, confirmMatch, decideMatch, resetMatch, linkRecord }
+  return { docs, stages, links, changes, myStages, myDocs, myChanges, linksByTopic, contestId, synonymsText, load, docById, confirmImport, saveStage, updateStageStatus, removeStage, applyRectification, confirmMatch, decideMatch, resetMatch, linkRecord, importJson, exportJson }
 })

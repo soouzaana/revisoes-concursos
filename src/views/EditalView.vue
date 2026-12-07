@@ -1,11 +1,12 @@
 <script setup>
 import { computed, reactive, ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import { Pencil, Plus, Trash2, ChevronDown, CalendarClock, FileUp } from 'lucide-vue-next'
+import { Pencil, Plus, Trash2, ChevronDown, CalendarClock, FileUp, FileJson } from 'lucide-vue-next'
 import { useConcursoStore } from '../stores/concurso'
 import { useSubjectsStore } from '../stores/subjects'
 import { useSettingsStore } from '../stores/settings'
 import { useToast } from '../composables/useToast'
+import { useEditalStore } from '../stores/edital'
 import { useConfirm } from '../composables/useConfirm'
 import { CONTEST_STATUS, TOPIC_STATUS, STATUS_ORDER, buildTree } from '../services/concursoEngine'
 import { formatDate } from '../utils/date'
@@ -21,6 +22,16 @@ const concurso = useConcursoStore(), subjects = useSubjectsStore(), settings = u
 const open = ref(false), editing = ref(null), errors = ref({})
 const blank = () => ({ name: '', role: '', board: '', examDate: '', status: 'studying' })
 const form = reactive(blank())
+const edital = useEditalStore()
+function exportJson() {
+  const data = edital.exportJson(); if (!data) return
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob)
+  a.download = `${(c.value.code || c.value.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'edital'}.json`
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+  toast.ok('JSON exportado')
+}
+const examOf = (sid) => (c.value?.examStructure || []).find((e) => e.subjectId === sid)
 const subjectName = ref(''), topicNames = reactive({}), collapsed = reactive({})
 
 const c = computed(() => concurso.current)
@@ -52,7 +63,9 @@ const statusColor = { not_started: 'bg-sunken', studying: 'bg-warn', partial: 'b
 
 <template>
   <PageHeader title="Edital" subtitle="Acompanhe o conteúdo programático sem precisar montar cronograma.">
-    <RouterLink to="/concurso/importar" class="btn-primary btn-sm" data-testid="go-import"><FileUp :size="14" /> Importar edital (PDF)</RouterLink>
+    <RouterLink to="/concurso/importar-json" class="btn-primary btn-sm" data-testid="go-import-json"><FileJson :size="14" /> Importar edital (JSON)</RouterLink>
+    <button v-if="c" class="btn-line btn-sm" data-testid="export-json" @click="exportJson">Exportar JSON</button>
+    <RouterLink to="/concurso/importar" class="btn-line btn-sm" data-testid="go-import"><FileUp :size="14" /> Importar edital (PDF)</RouterLink>
     <RouterLink v-if="c" to="/concurso/cruzamento" class="btn-line btn-sm">Cruzar com o histórico</RouterLink>
     <RouterLink v-if="c" to="/concurso/acompanhamento" class="btn-line btn-sm">Cronograma</RouterLink>
     <button v-if="c" class="btn-line btn-sm" @click="openForm(false)"><Plus :size="14" /> Novo concurso</button>
@@ -96,6 +109,7 @@ const statusColor = { not_started: 'bg-sunken', studying: 'bg-warn', partial: 'b
           </button>
           <button class="btn-ghost btn-sm !p-1.5 text-danger" :aria-label="`Remover ${s.name} do edital`" @click="removeSubject(s)"><Trash2 :size="14" /></button>
         </div>
+        <p v-if="examOf(s.id)?.questions != null" class="mt-1 pl-9 text-[11px] text-mute" data-testid="exam-weight">{{ examOf(s.id).questions }} questões · peso {{ examOf(s.id).weight ?? '—' }} · {{ examOf(s.id).points ?? '—' }} pts</p>
         <ProgressBar :value="concurso.progressFor(s.id).completionPct" class="mt-2" />
         <div v-if="!collapsed[s.id]" class="mt-3">
           <ul class="divide-y divide-line"><TopicNode v-for="n in tree(s.id)" :key="n.id" :node="n" /></ul>

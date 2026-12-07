@@ -17,6 +17,7 @@ const routes = [
   { path: '/concurso', name: 'hub-concurso', component: V('HubView'), meta: { title: 'Meu Concurso', area: 'concurso', hub: 'concurso' } },
   { path: '/concurso/edital', name: 'edital', component: V('EditalView'), meta: { title: 'Edital', area: 'concurso' } },
   { path: '/concurso/importar', name: 'edital-import', component: V('ImportEditalView'), meta: { title: 'Importar edital', area: 'concurso', parent: 'edital' } },
+  { path: '/concurso/importar-json', name: 'edital-import-json', component: V('ImportJsonView'), meta: { title: 'Importar edital (JSON)', area: 'concurso', parent: 'edital' } },
   { path: '/concurso/cruzamento', name: 'edital-match', component: V('MatchView'), meta: { title: 'Cruzamento com o histórico', area: 'concurso' } },
   { path: '/concurso/acompanhamento', name: 'schedule', component: V('ScheduleView'), meta: { title: 'Cronograma do concurso', area: 'concurso' } },
   { path: '/concurso/ciclo', name: 'cycle', component: V('CicloView'), meta: { title: 'Ciclo de estudos', area: 'concurso' } },

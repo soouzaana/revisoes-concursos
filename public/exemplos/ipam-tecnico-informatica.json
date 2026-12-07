@@ -1,0 +1,3157 @@
+{
+  "formato": "revisoes-concursos/edital",
+  "versao": 1,
+  "concurso": {
+    "id": "ipam-ro-2026-001-t02",
+    "nome": "Concurso Público do Instituto de Previdência e Assistência dos Servidores do Município de Porto Velho",
+    "sigla": "IPAM",
+    "edital": {
+      "numero": "001/2026",
+      "publicadoEm": "2026-10-28"
+    },
+    "orgao": "Instituto de Previdência e Assistência dos Servidores do Município de Porto Velho (IPAM)",
+    "municipio": "Porto Velho",
+    "uf": "RO",
+    "banca": "IBADE",
+    "cargo": {
+      "nome": "Técnico Autárquico – Informática",
+      "codigo": "T02",
+      "nivel": "Médio"
+    },
+    "vagas": "",
+    "requisitos": "",
+    "situacao": "studying",
+    "informacoesAdicionais": {
+      "observacaoDatas": "Datas previstas no Anexo II do edital; podem ser alteradas pelo IPAM ou pela banca IBADE."
+    }
+  },
+  "prova": {
+    "tipo": "Objetiva",
+    "data": "2027-02-21",
+    "turno": "Vespertino",
+    "totalQuestoes": 80,
+    "totalPontos": 130,
+    "alternativasPorQuestao": 5,
+    "respostasCorretas": 1
+  },
+  "datasImportantes": [
+    {
+      "id": "periodo-inscricoes",
+      "evento": "Período de inscrições",
+      "tipo": "inscricoes",
+      "inicio": "2026-11-03",
+      "fim": "2026-12-07",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "solicitacao-isencao",
+      "evento": "Solicitação de isenção",
+      "tipo": "isencao",
+      "inicio": "2026-11-05",
+      "fim": "2026-11-06",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "divulgacao-isencoes",
+      "evento": "Divulgação das isenções",
+      "tipo": "isencao",
+      "inicio": "2026-11-24",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "recursos-isencao",
+      "evento": "Recursos contra indeferimento da isenção",
+      "tipo": "recursos",
+      "inicio": "2026-11-25",
+      "fim": "2026-11-26",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-recursos-isencao",
+      "evento": "Resultado dos recursos de isenção",
+      "tipo": "isencao",
+      "inicio": "2026-12-03",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "pagamento-boleto",
+      "evento": "Último dia para pagamento do boleto",
+      "tipo": "pagamento",
+      "inicio": "2026-12-08",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "divulgacao-atendimentos-especiais",
+      "evento": "Divulgação dos atendimentos especiais e inscrições reservadas",
+      "tipo": "outro",
+      "inicio": "2026-12-15",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "recursos-atendimentos-especiais",
+      "evento": "Recursos contra essas divulgações",
+      "tipo": "recursos",
+      "inicio": "2026-12-16",
+      "fim": "2026-12-17",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "homologacao-inscricoes",
+      "evento": "Respostas aos recursos e homologação das inscrições",
+      "tipo": "homologacao",
+      "inicio": "2026-12-29",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "convocacao-prova",
+      "evento": "Convocação para a prova objetiva",
+      "tipo": "convocacao",
+      "inicio": "2027-02-15",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "prova-objetiva",
+      "evento": "Realização da prova objetiva",
+      "tipo": "prova_objetiva",
+      "inicio": "2027-02-21",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "gabarito-preliminar",
+      "evento": "Divulgação do gabarito preliminar",
+      "tipo": "gabarito",
+      "inicio": "2027-02-23",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "recursos-gabarito",
+      "evento": "Recursos contra o gabarito",
+      "tipo": "recursos",
+      "inicio": "2027-02-24",
+      "fim": "2027-02-25",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "gabarito-definitivo",
+      "evento": "Respostas aos recursos e gabarito definitivo",
+      "tipo": "gabarito",
+      "inicio": "2027-03-25",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-preliminar-objetiva",
+      "evento": "Resultado preliminar da prova objetiva",
+      "tipo": "resultado_preliminar",
+      "inicio": "2027-03-30",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "revisao-resultado-preliminar",
+      "evento": "Pedido de revisão do resultado preliminar",
+      "tipo": "recursos",
+      "inicio": "2027-03-31",
+      "fim": "2027-04-01",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-final-objetiva",
+      "evento": "Respostas aos pedidos de revisão e resultado final da prova objetiva",
+      "tipo": "resultado_definitivo",
+      "inicio": "2027-04-09",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "convocacao-heteroidentificacao-pcd",
+      "evento": "Convocação para heteroidentificação e perícia PCD",
+      "tipo": "convocacao",
+      "inicio": "2027-06-09",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "realizacao-heteroidentificacao-pcd",
+      "evento": "Realização da heteroidentificação e perícia PCD",
+      "tipo": "outro",
+      "inicio": "2027-06-12",
+      "fim": "2027-06-20",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-preliminar-heteroidentificacao-pcd",
+      "evento": "Resultado preliminar da heteroidentificação e perícia PCD",
+      "tipo": "resultado_preliminar",
+      "inicio": "2027-06-29",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "recursos-heteroidentificacao-pcd",
+      "evento": "Recursos contra o resultado preliminar",
+      "tipo": "recursos",
+      "inicio": "2027-06-30",
+      "fim": "2027-07-01",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-final-heteroidentificacao-pcd",
+      "evento": "Respostas aos recursos e resultado final dessas etapas",
+      "tipo": "resultado_definitivo",
+      "inicio": "2027-07-14",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "classificacao-preliminar",
+      "evento": "Classificação preliminar",
+      "tipo": "resultado_preliminar",
+      "inicio": "2027-07-20",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "revisao-classificacao",
+      "evento": "Pedido de revisão da classificação preliminar",
+      "tipo": "recursos",
+      "inicio": "2027-07-21",
+      "fim": "2027-07-22",
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    },
+    {
+      "id": "resultado-final-concurso",
+      "evento": "Resultado final do concurso",
+      "tipo": "resultado_final",
+      "inicio": "2027-07-28",
+      "fim": null,
+      "horario": "",
+      "observacao": "Data prevista (Anexo II do edital)."
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "ipam-lp",
+      "nome": "Língua Portuguesa",
+      "questoes": 10,
+      "peso": 1,
+      "pontuacao": 10,
+      "conteudos": [
+        {
+          "id": "lp-01",
+          "nome": "Interpretação e compreensão textual",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-01-01",
+              "nome": "Leitura, compreensão e interpretação de textos verbais e não verbais de diferentes gêneros.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-01-02",
+              "nome": "Identificação de tema, tese e finalidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-01-03",
+              "nome": "Informações explícitas e implícitas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-01-04",
+              "nome": "Pressupostos e inferências.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-02",
+          "nome": "Tipologia e gêneros textuais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-02-01",
+              "nome": "Tipologia textual.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-02-02",
+              "nome": "Gêneros textuais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-03",
+          "nome": "Coerência e coesão",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-03-01",
+              "nome": "Coerência textual.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-03-02",
+              "nome": "Coesão textual.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-03-03",
+              "nome": "Referenciação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-03-04",
+              "nome": "Conectores.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-03-05",
+              "nome": "Progressão textual.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-04",
+          "nome": "Semântica",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-04-01",
+              "nome": "Sinonímia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-02",
+              "nome": "Antonímia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-03",
+              "nome": "Polissemia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-04",
+              "nome": "Homonímia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-05",
+              "nome": "Paronímia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-06",
+              "nome": "Denotação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-07",
+              "nome": "Conotação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-04-08",
+              "nome": "Figuras de linguagem.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-05",
+          "nome": "Ortografia",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-05-01",
+              "nome": "Ortografia oficial.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-05-02",
+              "nome": "Emprego de letras.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-05-03",
+              "nome": "Acentuação gráfica.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-05-04",
+              "nome": "Uso do hífen.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-06",
+          "nome": "Morfologia",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-06-01",
+              "nome": "Classes de palavras e seus empregos no texto.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-06-02",
+              "nome": "Estrutura e formação de palavras.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-06-03",
+              "nome": "Flexão nominal e verbal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-06-04",
+              "nome": "Emprego de tempos e modos verbais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-07",
+          "nome": "Sintaxe",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-07-01",
+              "nome": "Termos da oração.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-07-02",
+              "nome": "Período simples e composto.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-07-03",
+              "nome": "Coordenação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-07-04",
+              "nome": "Subordinação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-08",
+          "nome": "Concordância",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-08-01",
+              "nome": "Concordância nominal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-08-02",
+              "nome": "Concordância verbal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-09",
+          "nome": "Regência",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-09-01",
+              "nome": "Regência nominal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-09-02",
+              "nome": "Regência verbal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-10",
+          "nome": "Crase",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-10-01",
+              "nome": "Emprego do sinal indicativo de crase.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-11",
+          "nome": "Colocação pronominal",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-11-01",
+              "nome": "Regras de colocação pronominal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-12",
+          "nome": "Pontuação",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-12-01",
+              "nome": "Sinais de pontuação e seus empregos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-13",
+          "nome": "Reescrita textual",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-13-01",
+              "nome": "Reescrita de frases e parágrafos com preservação do sentido.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "lp-14",
+          "nome": "Variação linguística",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "lp-14-01",
+              "nome": "Variação linguística.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-14-02",
+              "nome": "Adequação vocabular.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "lp-14-03",
+              "nome": "Norma-padrão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipam-rlm",
+      "nome": "Raciocínio Lógico e Matemático",
+      "questoes": 5,
+      "peso": 1,
+      "pontuacao": 5,
+      "conteudos": [
+        {
+          "id": "rlm-01",
+          "nome": "Estruturas lógicas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-01-01",
+              "nome": "Relações entre pessoas, objetos, lugares e eventos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-02",
+          "nome": "Lógica proposicional",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-02-01",
+              "nome": "Proposições.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-02-02",
+              "nome": "Conectivos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-02-03",
+              "nome": "Negações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-02-04",
+              "nome": "Equivalências.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-02-05",
+              "nome": "Implicações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-02-06",
+              "nome": "Tabelas-verdade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-03",
+          "nome": "Argumentação lógica",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-03-01",
+              "nome": "Validade de argumentos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-03-02",
+              "nome": "Diagramas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-04",
+          "nome": "Conjuntos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-04-01",
+              "nome": "Conjuntos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-04-02",
+              "nome": "Operações com conjuntos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-05",
+          "nome": "Conjuntos numéricos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-05-01",
+              "nome": "Números inteiros.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-05-02",
+              "nome": "Números racionais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-05-03",
+              "nome": "Números reais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-06",
+          "nome": "Operações fundamentais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-06-01",
+              "nome": "Operações fundamentais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-06-02",
+              "nome": "Frações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-06-03",
+              "nome": "Números decimais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-07",
+          "nome": "Razão e proporção",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-07-01",
+              "nome": "Razão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-07-02",
+              "nome": "Proporção.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-07-03",
+              "nome": "Regra de três simples.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-07-04",
+              "nome": "Regra de três composta.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-08",
+          "nome": "Porcentagem",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-08-01",
+              "nome": "Porcentagens.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-08-02",
+              "nome": "Acréscimos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-08-03",
+              "nome": "Descontos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-09",
+          "nome": "Equações",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-09-01",
+              "nome": "Equações de primeiro grau.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-09-02",
+              "nome": "Sistemas de primeiro grau.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-10",
+          "nome": "Grandezas e medidas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-10-01",
+              "nome": "Grandezas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-10-02",
+              "nome": "Medidas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-11",
+          "nome": "Sequências",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-11-01",
+              "nome": "Sequências numéricas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-11-02",
+              "nome": "Padrões.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-12",
+          "nome": "Análise combinatória",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-12-01",
+              "nome": "Princípios básicos de contagem.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-12-02",
+              "nome": "Arranjos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-12-03",
+              "nome": "Combinações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-13",
+          "nome": "Probabilidade",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-13-01",
+              "nome": "Probabilidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-14",
+          "nome": "Estatística e interpretação de dados",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-14-01",
+              "nome": "Média aritmética.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-14-02",
+              "nome": "Leitura de dados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-14-03",
+              "nome": "Interpretação de tabelas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-14-04",
+              "nome": "Interpretação de gráficos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-14-05",
+              "nome": "Informações quantitativas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "rlm-15",
+          "nome": "Resolução de problemas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "rlm-15-01",
+              "nome": "Situações do cotidiano.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "rlm-15-02",
+              "nome": "Situações do serviço público.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipam-inf",
+      "nome": "Informática Básica",
+      "questoes": 5,
+      "peso": 1,
+      "pontuacao": 5,
+      "conteudos": [
+        {
+          "id": "inf-01",
+          "nome": "Conceitos fundamentais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-01-01",
+              "nome": "Hardware.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-01-02",
+              "nome": "Software.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-01-03",
+              "nome": "Periféricos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-01-04",
+              "nome": "Armazenamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-02",
+          "nome": "Windows",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-02-01",
+              "nome": "Windows 10.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-02",
+              "nome": "Windows 11.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-03",
+              "nome": "Área de trabalho.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-04",
+              "nome": "Janelas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-05",
+              "nome": "Configurações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-06",
+              "nome": "Gerenciamento de arquivos e pastas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-07",
+              "nome": "Atalhos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-08",
+              "nome": "Pesquisa.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-09",
+              "nome": "Instalação e remoção de programas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-02-10",
+              "nome": "Impressão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-03",
+          "nome": "Linux",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-03-01",
+              "nome": "Noções de Linux.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-04",
+          "nome": "Suítes de escritório",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-04-01",
+              "nome": "Microsoft Office.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-04-02",
+              "nome": "Microsoft 365.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-04-03",
+              "nome": "LibreOffice.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-05",
+          "nome": "Processadores de texto",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-05-01",
+              "nome": "Edição e formatação de textos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-06",
+          "nome": "Planilhas eletrônicas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-06-01",
+              "nome": "Fórmulas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-06-02",
+              "nome": "Funções.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-06-03",
+              "nome": "Referências.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-06-04",
+              "nome": "Filtros.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-06-05",
+              "nome": "Gráficos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-07",
+          "nome": "Apresentações",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-07-01",
+              "nome": "Ferramentas de apresentação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-08",
+          "nome": "Internet e intranet",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-08-01",
+              "nome": "Internet.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-02",
+              "nome": "Intranet.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-03",
+              "nome": "Navegadores.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-04",
+              "nome": "Mecanismos de busca.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-05",
+              "nome": "Correio eletrônico.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-06",
+              "nome": "Calendários.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-07",
+              "nome": "Ferramentas de colaboração.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-08-08",
+              "nome": "Armazenamento em nuvem.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-09",
+          "nome": "Arquivos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-09-01",
+              "nome": "Formatos de arquivos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-09-02",
+              "nome": "Compactação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-09-03",
+              "nome": "Compartilhamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-10",
+          "nome": "Segurança da informação",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-10-01",
+              "nome": "Senhas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-02",
+              "nome": "Autenticação multifator.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-03",
+              "nome": "Malware.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-04",
+              "nome": "Phishing.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-05",
+              "nome": "Navegação segura.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-06",
+              "nome": "Atualizações.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-07",
+              "nome": "Antivírus.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-08",
+              "nome": "Firewall.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-09",
+              "nome": "Cópias de segurança.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-10-10",
+              "nome": "Recuperação de dados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-11",
+          "nome": "Certificação digital",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-11-01",
+              "nome": "Certificados digitais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "inf-11-02",
+              "nome": "Assinaturas digitais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "inf-12",
+          "nome": "Proteção de dados",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "inf-12-01",
+              "nome": "Boas práticas de proteção de dados pessoais no uso de recursos computacionais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipam-adm",
+      "nome": "Noções de Administração Pública, Atendimento e Ética",
+      "questoes": 5,
+      "peso": 1,
+      "pontuacao": 5,
+      "conteudos": [
+        {
+          "id": "adm-01",
+          "nome": "Administração Pública",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-01-01",
+              "nome": "Princípios constitucionais da Administração Pública.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-01-02",
+              "nome": "Administração direta.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-01-03",
+              "nome": "Administração indireta.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-01-04",
+              "nome": "Autarquias.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-02",
+          "nome": "Agentes públicos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-02-01",
+              "nome": "Direitos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-02-02",
+              "nome": "Deveres.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-02-03",
+              "nome": "Responsabilidades.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-02-04",
+              "nome": "Condutas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-03",
+          "nome": "Atos e poderes administrativos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-03-01",
+              "nome": "Noções de atos administrativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-03-02",
+              "nome": "Poderes administrativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-04",
+          "nome": "Serviços públicos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-04-01",
+              "nome": "Serviços públicos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-04-02",
+              "nome": "Atendimento ao cidadão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-05",
+          "nome": "Comunicação",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-05-01",
+              "nome": "Comunicação no ambiente de trabalho.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-06",
+          "nome": "Qualidade e eficiência",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-06-01",
+              "nome": "Qualidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-06-02",
+              "nome": "Eficiência.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-06-03",
+              "nome": "Organização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-06-04",
+              "nome": "Trabalho em equipe.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-06-05",
+              "nome": "Gestão do tempo.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-06-06",
+              "nome": "Solução de conflitos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-07",
+          "nome": "Rotinas administrativas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-07-01",
+              "nome": "Planejamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-07-02",
+              "nome": "Processos administrativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-07-03",
+              "nome": "Rotinas administrativas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-07-04",
+              "nome": "Protocolo.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-07-05",
+              "nome": "Tramitação de documentos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-08",
+          "nome": "Ética e integridade",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-08-01",
+              "nome": "Ética.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-08-02",
+              "nome": "Integridade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-08-03",
+              "nome": "Interesse público.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-08-04",
+              "nome": "Impessoalidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-08-05",
+              "nome": "Transparência.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-08-06",
+              "nome": "Prestação de contas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-09",
+          "nome": "Acesso à informação",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-09-01",
+              "nome": "Lei Federal nº 12.527/2011.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-10",
+          "nome": "Proteção de dados pessoais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-10-01",
+              "nome": "Lei Federal nº 13.709/2018 (LGPD).",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-11",
+          "nome": "Contratações públicas",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-11-01",
+              "nome": "Lei Federal nº 14.133/2021.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-11-02",
+              "nome": "Princípios.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-11-03",
+              "nome": "Agentes.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-11-04",
+              "nome": "Fases básicas da contratação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-11-05",
+              "nome": "Fiscalização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-11-06",
+              "nome": "Gestão contratual.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "adm-12",
+          "nome": "Redação oficial",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "adm-12-01",
+              "nome": "Finalidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-12-02",
+              "nome": "Clareza.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-12-03",
+              "nome": "Concisão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-12-04",
+              "nome": "Formalidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-12-05",
+              "nome": "Padronização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "adm-12-06",
+              "nome": "Principais documentos administrativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipam-leg",
+      "nome": "Noções de Legislação Institucional, Previdenciária e de Assistência à Saúde",
+      "questoes": 5,
+      "peso": 1,
+      "pontuacao": 5,
+      "conteudos": [
+        {
+          "id": "leg-01",
+          "nome": "Constituição Federal",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-01-01",
+              "nome": "Administração Pública e servidores públicos: arts. 37 a 41.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-01-02",
+              "nome": "Art. 40: Regime Próprio de Previdência Social.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-01-03",
+              "nome": "Custeio da seguridade social: art. 149 e parágrafos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-02",
+          "nome": "Emenda Constitucional nº 103/2019",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-02-01",
+              "nome": "Dispositivos aplicáveis aos Regimes Próprios de Previdência Social dos Municípios.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-03",
+          "nome": "Lei Federal nº 9.717/1998",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-03-01",
+              "nome": "Normas gerais de organização e funcionamento dos Regimes Próprios de Previdência Social.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-04",
+          "nome": "Lei Federal nº 10.887/2004",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-04-01",
+              "nome": "Base de cálculo da contribuição.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-04-02",
+              "nome": "Cálculo dos proventos, no que aplicável ao RPPS municipal.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-05",
+          "nome": "Portaria MTP nº 1.467/2022",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-05-01",
+              "nome": "Conceitos gerais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-05-02",
+              "nome": "Filiação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-05-03",
+              "nome": "Segurados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-05-04",
+              "nome": "Dependentes.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-05-05",
+              "nome": "Regras de custeio.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-06",
+          "nome": "Lei Complementar Municipal nº 385/2010",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-06-01",
+              "nome": "Provimento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-02",
+              "nome": "Vacância.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-03",
+              "nome": "Direitos e vantagens.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-04",
+              "nome": "Deveres.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-05",
+              "nome": "Proibições.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-06",
+              "nome": "Responsabilidades.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-07",
+              "nome": "Regime disciplinar.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-06-08",
+              "nome": "Processo administrativo disciplinar.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-07",
+          "nome": "Lei Complementar Municipal nº 404/2010",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-07-01",
+              "nome": "Finalidades do RPPS/IPAM.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-07-02",
+              "nome": "Segurados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-07-03",
+              "nome": "Dependentes.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-07-04",
+              "nome": "Benefícios.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-07-05",
+              "nome": "Custeio.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-08",
+          "nome": "Lei Complementar Municipal nº 841/2021",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-08-01",
+              "nome": "Serviço de Assistência à Saúde.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-02",
+              "nome": "Fundo de Assistência à Saúde (FAS).",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-03",
+              "nome": "Filiação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-04",
+              "nome": "Usuários.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-05",
+              "nome": "Dependentes.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-06",
+              "nome": "Custeio.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-08-07",
+              "nome": "Utilização dos serviços.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-09",
+          "nome": "Lei Complementar Municipal nº 866/2021",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-09-01",
+              "nome": "Plano de Carreira, Cargos e Remuneração do IPAM.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-09-02",
+              "nome": "Quadro técnico.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-09-03",
+              "nome": "Ingresso.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-09-04",
+              "nome": "Atribuições dos cargos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-10",
+          "nome": "Lei Complementar Municipal nº 870/2021",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-10-01",
+              "nome": "Regime de Previdência Complementar.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-10-02",
+              "nome": "Conceito.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-10-03",
+              "nome": "Abrangência.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-10-04",
+              "nome": "Adesão.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "leg-11",
+          "nome": "Lei Complementar Municipal nº 886/2022",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "leg-11-01",
+              "nome": "Organização do IPAM.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-11-02",
+              "nome": "Finalidade.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-11-03",
+              "nome": "Estrutura organizacional.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "leg-11-04",
+              "nome": "Competências institucionais.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipam-esp",
+      "nome": "Conhecimentos Específicos",
+      "questoes": 50,
+      "peso": 2,
+      "pontuacao": 100,
+      "conteudos": [
+        {
+          "id": "esp-01",
+          "nome": "Arquitetura e componentes de microcomputadores",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-01-01",
+              "nome": "Processadores.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-02",
+              "nome": "Memória.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-03",
+              "nome": "Placa-mãe.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-04",
+              "nome": "Armazenamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-05",
+              "nome": "Fontes.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-06",
+              "nome": "Interfaces.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-07",
+              "nome": "Impressoras.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-01-08",
+              "nome": "Periféricos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-02",
+          "nome": "Montagem e manutenção de hardware",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-02-01",
+              "nome": "Montagem.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-02-02",
+              "nome": "Instalação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-02-03",
+              "nome": "Configuração.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-02-04",
+              "nome": "Diagnóstico.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-02-05",
+              "nome": "Manutenção preventiva.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-02-06",
+              "nome": "Manutenção corretiva.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-03",
+          "nome": "Sistemas operacionais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-03-01",
+              "nome": "Windows 10.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-02",
+              "nome": "Windows 11.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-03",
+              "nome": "Noções de Linux.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-04",
+              "nome": "Instalação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-05",
+              "nome": "Atualização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-06",
+              "nome": "Usuários.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-07",
+              "nome": "Permissões.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-08",
+              "nome": "Serviços.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-09",
+              "nome": "Logs.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-10",
+              "nome": "Sistemas de arquivos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-03-11",
+              "nome": "Solução de problemas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-04",
+          "nome": "Aplicativos, drivers e utilitários",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-04-01",
+              "nome": "Instalação de aplicativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-04-02",
+              "nome": "Configuração de aplicativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-04-03",
+              "nome": "Atualização de aplicativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-04-04",
+              "nome": "Instalação e atualização de drivers.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-04-05",
+              "nome": "Utilitários.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-05",
+          "nome": "Redes de computadores",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-05-01",
+              "nome": "Modelo OSI.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-02",
+              "nome": "Modelo TCP/IP.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-03",
+              "nome": "Endereçamento IPv4.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-04",
+              "nome": "Endereçamento IPv6.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-05",
+              "nome": "Máscaras.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-06",
+              "nome": "Gateway.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-07",
+              "nome": "DNS.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-08",
+              "nome": "DHCP.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-09",
+              "nome": "Ethernet.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-10",
+              "nome": "Wi-Fi.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-11",
+              "nome": "Cabeamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-12",
+              "nome": "Switches.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-13",
+              "nome": "Roteadores.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-14",
+              "nome": "Compartilhamento de recursos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-15",
+              "nome": "VLAN.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-16",
+              "nome": "VPN.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-05-17",
+              "nome": "Ferramentas de diagnóstico de rede.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-06",
+          "nome": "Segurança de estações e redes",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-06-01",
+              "nome": "Antivírus.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-02",
+              "nome": "Firewall.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-03",
+              "nome": "Controle de acesso.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-04",
+              "nome": "Autenticação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-05",
+              "nome": "Malware.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-06",
+              "nome": "Phishing.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-07",
+              "nome": "Vulnerabilidades.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-08",
+              "nome": "Atualização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-09",
+              "nome": "Criptografia.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-06-10",
+              "nome": "Boas práticas de segurança.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-07",
+          "nome": "Backup",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-07-01",
+              "nome": "Tipos de backup.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-07-02",
+              "nome": "Mídias.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-07-03",
+              "nome": "Rotinas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-07-04",
+              "nome": "Retenção.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-07-05",
+              "nome": "Restauração.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-07-06",
+              "nome": "Verificação.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-08",
+          "nome": "Atendimento e suporte ao usuário",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-08-01",
+              "nome": "Registro de chamados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-02",
+              "nome": "Classificação de chamados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-03",
+              "nome": "Solução de chamados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-04",
+              "nome": "Inventário de ativos.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-05",
+              "nome": "Documentação técnica.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-06",
+              "nome": "Orientação ao usuário.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-08-07",
+              "nome": "Treinamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-09",
+          "nome": "Suítes de escritório",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-09-01",
+              "nome": "Microsoft Office.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-09-02",
+              "nome": "Microsoft 365.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-09-03",
+              "nome": "LibreOffice.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-09-04",
+              "nome": "Suporte às ferramentas.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-10",
+          "nome": "Diretórios e administração de usuários",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-10-01",
+              "nome": "Noções de diretórios.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-10-02",
+              "nome": "Administração de usuários.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-11",
+          "nome": "Virtualização e serviços em nuvem",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-11-01",
+              "nome": "Noções de virtualização.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-11-02",
+              "nome": "Serviços em nuvem.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-12",
+          "nome": "Banco de dados",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-12-01",
+              "nome": "Noções de banco de dados.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-12-02",
+              "nome": "SQL.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-13",
+          "nome": "Proteção de dados pessoais",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-13-01",
+              "nome": "Lei Federal nº 13.709/2018 (LGPD).",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-13-02",
+              "nome": "Segurança da informação conforme a LGPD.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        },
+        {
+          "id": "esp-14",
+          "nome": "Sistemas corporativos",
+          "status": "not_started",
+          "dataConclusao": null,
+          "observacoes": "",
+          "subtopicos": [
+            {
+              "id": "esp-14-01",
+              "nome": "Apoio a sistemas de orçamento.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-14-02",
+              "nome": "Sistemas de execução financeira.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            },
+            {
+              "id": "esp-14-03",
+              "nome": "Sistemas de gestão administrativa.",
+              "status": "not_started",
+              "dataConclusao": null,
+              "observacoes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

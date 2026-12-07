@@ -79,6 +79,37 @@ Três áreas + histórico (sidebar no desktop, barra inferior no celular):
 - **Revisões diárias/semanais** (frequência configurável), **matérias/assuntos ativos** e **Caderno de erros** continuam como antes.
 - **Tempo de estudo:** ao registrar um estudo é possível informar os minutos (opcional). O tempo das sessões do ciclo é somado ao dos estudos; não registre o mesmo tempo nos dois lugares.
 
+## Importar edital via JSON
+
+`Meu Concurso → Edital → Importar edital (JSON)`. Tudo é local (nenhum arquivo sai do aparelho; funciona offline).
+
+**Primeira importação do IPAM:** abra a tela, toque em **Usar exemplo do IPAM** (ou selecione `public/exemplos/ipam-tecnico-informatica.json`), confira a prévia e toque em **Confirmar importação**.
+
+Fluxo: escolher `.json` → validação (erros apontam o caminho do campo, ex. `disciplinas[2].conteudos[0].status`) → prévia (concurso, banca, cargo, prova, questões/peso/pontos por disciplina, datas e a hierarquia) → confirmar ou cancelar.
+
+- **Segurança:** a gravação é uma única transação (tudo ou nada). Nada existente é apagado ou sobrescrito; matérias com o mesmo nome são reutilizadas.
+- **Duplicidade:** o mesmo arquivo (hash) só pode ser cancelado; mesmo identificador/nome+cargo+banca permite cancelar ou importar como **nova versão** (concurso separado "… (versão N)", com os estudos e o progresso do original intactos).
+- **Integração:** conteúdos e subtópicos entram na mesma estrutura do edital manual (status, revisões, cruzamento, estatísticas); datas viram etapas do Cronograma; questões/peso/pontuação ficam em `examStructure` do concurso e aparecem em cada disciplina.
+- **Exportar:** `Edital → Exportar JSON` gera um arquivo reimportável do concurso atual (com o progresso atual).
+
+Formato (`formato: "revisoes-concursos/edital"`, `versao: 1`) — sem limite de disciplinas, conteúdos ou subtópicos:
+
+```json
+{
+  "formato": "revisoes-concursos/edital", "versao": 1,
+  "concurso": { "id": "id-unico", "nome": "...", "sigla": "", "edital": { "numero": "", "publicadoEm": "AAAA-MM-DD" },
+    "orgao": "", "municipio": "", "uf": "", "banca": "", "cargo": { "nome": "...", "codigo": "", "nivel": "" },
+    "vagas": "", "requisitos": "", "situacao": "studying", "informacoesAdicionais": {} },
+  "prova": { "tipo": "Objetiva", "data": "AAAA-MM-DD", "turno": "", "totalQuestoes": 80, "totalPontos": 130, "alternativasPorQuestao": 5, "respostasCorretas": 1 },
+  "datasImportantes": [ { "id": "", "evento": "...", "tipo": "inscricoes", "inicio": "AAAA-MM-DD", "fim": "AAAA-MM-DD", "horario": "", "observacao": "" } ],
+  "disciplinas": [ { "id": "", "nome": "...", "questoes": 10, "peso": 1, "pontuacao": 10,
+    "conteudos": [ { "id": "", "nome": "...", "status": "not_started", "dataConclusao": null, "observacoes": "",
+      "subtopicos": [ { "id": "", "nome": "...", "status": "not_started", "dataConclusao": null, "observacoes": "" } ] } ] } ]
+}
+```
+
+Obrigatórios: `concurso.id`, `concurso.nome`, `concurso.cargo.nome`, `disciplinas[]` (com `id`, `nome`, `conteudos`) e `id`/`nome` de cada conteúdo e subtópico (ids únicos no arquivo). Status aceitos: `not_started`, `studying`, `partial`, `studied`, `reviewing`, `mastered` (também `nao_iniciado`, `em_andamento`, `concluido`, `revisado`). `tipo` das datas é opcional (se omitido é deduzido do nome do evento por regras simples; valores em `STAGE_TYPES`). Totais que não batem geram apenas avisos.
+
 ## Importação do edital, cruzamento e acompanhamento (v4) — custo zero
 
 Tudo roda **no seu aparelho**: nenhum PDF é enviado a servidor, não há chave de API, backend, assinatura nem serviço pago. Funciona offline depois de instalado como PWA (os arquivos do OCR e do PDF.js ficam no pacote).

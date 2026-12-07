@@ -60,7 +60,7 @@ const SIT = { good: 'bg-ok-soft text-ok', bad: 'bg-danger-soft text-danger', wai
   </PageHeader>
 
   <EmptyState v-if="!c" title="Nenhum concurso cadastrado" text="Importe o edital em PDF ou cadastre o concurso manualmente.">
-    <RouterLink to="/concurso/importar" class="btn-primary"><Upload :size="16" /> Importar edital</RouterLink><RouterLink to="/concurso/edital" class="btn-line">Cadastrar manualmente</RouterLink>
+    <RouterLink to="/concurso/importar-json" class="btn-primary"><Upload :size="16" /> Importar JSON</RouterLink><RouterLink to="/concurso/importar" class="btn-line"><Upload :size="16" /> Importar PDF</RouterLink><RouterLink to="/concurso/edital" class="btn-line">Cadastrar manualmente</RouterLink>
   </EmptyState>
 
   <template v-else>
